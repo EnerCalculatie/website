@@ -1,27 +1,23 @@
 [
   {
-    "title": "Airco koelen op zonne-energie: hoe onderbouwt u het directe verbruik van de eigen PV-opwek?",
-    "keyword": "airco op zonne-energie laten draaien",
-    "intent": "commercieel",
-    "contentType": "SEO",
+    "title": "Trillingen en klankbordeffect bij de buiteneenheid van een warmtepomp: zo voorkomt u geluidsoverlast op een plat dak",
+    "keyword": "warmtepomp trillingsdempers plat dak",
+    "intent": "informatief",
+    "contentType": "PRACTICAL",
     "priority": 8,
-    "slug": "airco-koelen-op-zonne-energie-hoe-onderbouwt-u-het-directe-verbruik-van-de-eigen-pv-opwek",
-    "status": "generated",
-    "createdAt": "2026-11-17T12:43:25.908Z",
-    "generatedSlug": "airco-draaien-op-zonnepanelen-eigen-verbruik-verhogen",
-    "generatedAt": "2026-11-19T12:27:57.523Z"
+    "slug": "trillingen-en-klankbordeffect-bij-de-buiteneenheid-van-een-warmtepomp-zo-voorkomt-u-geluidsoverlast-op-een-plat-dak",
+    "status": "planned",
+    "createdAt": "2026-12-01T22:11:03.457Z"
   },
   {
-    "title": "Calculatiefouten in installatiemateriaal voorkomen: zo beschermt u de marges op uw verduurzamingsofferte",
-    "keyword": "calculatie installatiebedrijf verduurzaming",
-    "intent": "commercieel",
-    "contentType": "PRACTICAL",
-    "priority": 7,
-    "slug": "calculatiefouten-in-installatiemateriaal-voorkomen-zo-beschermt-u-de-marges-op-uw-verduurzamingsofferte",
-    "status": "generated",
-    "createdAt": "2026-10-08T11:06:23.110Z",
-    "generatedSlug": "calculatiefouten-voorkomen-duurzame-installaties",
-    "generatedAt": "2026-11-26T13:32:38.902Z"
+    "title": "Hybride warmtepomp aansluiten op een oudere cv-ketel: combineren of tegelijk vervangen?",
+    "keyword": "hybride warmtepomp oude cv ketel vervangen",
+    "intent": "informatief",
+    "contentType": "SEO",
+    "priority": 8,
+    "slug": "hybride-warmtepomp-aansluiten-op-een-oudere-cv-ketel-combineren-of-tegelijk-vervangen",
+    "status": "planned",
+    "createdAt": "2026-12-01T22:11:03.463Z"
   },
   {
     "title": "Airco verwarmen bij vorst: hoe daalt de COP en voorkomt u een hoge energierekening?",
@@ -32,6 +28,26 @@
     "slug": "airco-verwarmen-bij-vorst-hoe-daalt-de-cop-en-voorkomt-u-een-hoge-energierekening",
     "status": "planned",
     "createdAt": "2026-10-27T09:32:29.645Z"
+  },
+  {
+    "title": "Laadpaal met vaste kabel of socket thuis: welke keuze past het beste bij uw situatie?",
+    "keyword": "laadpaal vaste kabel of socket",
+    "intent": "commercieel",
+    "contentType": "SEO",
+    "priority": 7,
+    "slug": "laadpaal-met-vaste-kabel-of-socket-thuis-welke-keuze-past-het-beste-bij-uw-situatie",
+    "status": "planned",
+    "createdAt": "2026-12-01T22:11:03.459Z"
+  },
+  {
+    "title": "Airco als zoneverwarming op de thuiswerkplek: wat levert het op aan gasbesparing?",
+    "keyword": "airco bijverwarming thuiswerkplek gasbesparing",
+    "intent": "informatief",
+    "contentType": "PRACTICAL",
+    "priority": 7,
+    "slug": "airco-als-zoneverwarming-op-de-thuiswerkplek-wat-levert-het-op-aan-gasbesparing",
+    "status": "planned",
+    "createdAt": "2026-12-01T22:11:03.461Z"
   },
   {
     "title": "Geluid van een omvormer voor zonnepanelen: waar op letten bij de plaatsing in de woning?",
@@ -317,6 +333,18 @@
     "generatedSlug": "verduurzaming-kosten-baten-analyse",
     "generatedAt": "2026-07-13T06:24:02.636Z",
     "seoGeoScore": 83
+  },
+  {
+    "title": "Airco koelen op zonne-energie: hoe onderbouwt u het directe verbruik van de eigen PV-opwek?",
+    "keyword": "airco op zonne-energie laten draaien",
+    "intent": "commercieel",
+    "contentType": "SEO",
+    "priority": 8,
+    "slug": "airco-koelen-op-zonne-energie-hoe-onderbouwt-u-het-directe-verbruik-van-de-eigen-pv-opwek",
+    "status": "generated",
+    "createdAt": "2026-11-17T12:43:25.908Z",
+    "generatedSlug": "airco-draaien-op-zonnepanelen-eigen-verbruik-verhogen",
+    "generatedAt": "2026-11-19T12:27:57.523Z"
   },
   {
     "title": "Onderhoud van de warmtepomp: wat is de invloed op het rendement en stroomverbruik?",
@@ -829,6 +857,18 @@
     "seoGeoScore": 85,
     "abandonReason": "Samengevoegd met /blog/netcongestie-wachtlijst-zakelijk-2026 (301): dun artikel dat op hetzelfde zoekwoord mikte als een bestaand, uitgebreider artikel. De FAQ's bevatten bovendien verzonnen subsidiebedragen.",
     "abandonedAt": "2026-07-15T16:38:54.556Z"
+  },
+  {
+    "title": "Calculatiefouten in installatiemateriaal voorkomen: zo beschermt u de marges op uw verduurzamingsofferte",
+    "keyword": "calculatie installatiebedrijf verduurzaming",
+    "intent": "commercieel",
+    "contentType": "PRACTICAL",
+    "priority": 7,
+    "slug": "calculatiefouten-in-installatiemateriaal-voorkomen-zo-beschermt-u-de-marges-op-uw-verduurzamingsofferte",
+    "status": "generated",
+    "createdAt": "2026-10-08T11:06:23.110Z",
+    "generatedSlug": "calculatiefouten-voorkomen-duurzame-installaties",
+    "generatedAt": "2026-11-26T13:32:38.902Z"
   },
   {
     "title": "Geluidsomkasting voor de warmtepomp: hoe onderbouwt u de dB(A)-reductie bij de erfgrens?",
