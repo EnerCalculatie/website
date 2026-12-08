@@ -2753,4 +2753,28 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Waarom is een exacte RVO-meldcode belangrijk bij warmtepomp-offertes?', answer: 'De RVO eist dat de meldcode op de offerte exact overeenkomt met de fysiek geleverde warmtepomp. Bij een afwijking wordt de subsidieaanvraag afgewezen.' },
     ],
   },
+  {
+    slug: 'geen-dubbele-energiebelasting-thuisbatterij-2027',
+    readingTimeMinutes: 2,
+    title: 'Geen dubbele energiebelasting op thuisbatterijen vanaf 2027',
+    seoTitle: 'Dubbele belasting thuisbatterij vervalt in 2027',
+    description:
+      'Energieleveranciers kunnen vanaf 1 januari 2027 dubbele energiebelasting bij thuisbatterijen voorkomen. Ontdek wat dit betekent voor de terugverdientijd.',
+    date: '2026-12-08',
+    excerpt:
+      'Vanaf 1 januari 2027 kunnen energieleveranciers dubbele energiebelasting bij thuisbatterijen voorkomen. Dit besluit beschermt het rendement en de terugverdientijd van thuisaccu\'s.',
+    tags: ['Nieuws', 'thuisbatterij', 'energiebelasting', 'salderingsregeling 2027', 'dynamisch contract', 'energie-opslag'],
+    keyPoints: [
+      'Geen dubbele heffing van energiebelasting op teruggeleverde batterijstroom vanaf 1 januari 2027.',
+      'Verrekening vindt plaats via een slimme meter en een goedgekeurd administratief rekenmodel.',
+      'Vrijstelling geldt uitsluitend voor teruglevering aan het net; eigen verbruik blijft normaal belast.',
+      'Energieleveranciers zijn niet verplicht de regeling direct per 1 januari 2027 door te voeren.',
+    ],
+    category: 'Thuisbatterijen',
+    faq: [
+      { question: 'Wanneer vervalt de dubbele energiebelasting voor thuisbatterijen?', answer: 'Vanaf 1 januari 2027 kunnen energieleveranciers via een goedgekeurde rekenmethode voorkomen dat er dubbele energiebelasting wordt geheven op opgeslagen stroom.' },
+      { question: 'Geldt de belastingvrijstelling ook voor eigen stroomverbruik?', answer: 'Nee, de vrijstelling geldt alleen voor ingekochte stroom die in de thuisbatterij wordt opgeslagen en later weer op het net wordt teruggeleverd. Zelf verbruikte stroom blijft belast.' },
+      { question: 'Is elke energieleverancier verplicht dit per 2027 toe te passen?', answer: 'Nee, energieleveranciers zijn niet verplicht om de reken- en meetmethode direct per 1 januari 2027 in te voeren. Zij kunnen dit ook later implementeren.' },
+    ],
+  },
 ];
