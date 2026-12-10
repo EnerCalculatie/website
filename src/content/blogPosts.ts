@@ -2777,4 +2777,27 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Is elke energieleverancier verplicht dit per 2027 toe te passen?', answer: 'Nee, energieleveranciers zijn niet verplicht om de reken- en meetmethode direct per 1 januari 2027 in te voeren. Zij kunnen dit ook later implementeren.' },
     ],
   },
+  {
+    slug: 'warmtepomp-plat-dak-geluidseisen-trillingsdemping',
+    readingTimeMinutes: 2,
+    title: 'Warmtepomp op een plat dak: geluidseisen en trillingsdemping',
+    seoTitle: 'Warmtepomp op plat dak: geluidseisen & trillingsdemping',
+    description:
+      'Ontdek hoe je voldoet aan de BBL-geluidseisen van 40 dB(A) bij een warmtepomp op een plat dak via trillingsdemping, betonplaten en flexibele leidingen.',
+    date: '2026-12-10',
+    excerpt:
+      'Sinds het BBL geldt een strikte geluidsnorm van maximaal 40 dB(A) \'s nachts. Ontdek hoe je trillingen en het klankbordeffect op een plat dak voorkomt.',
+    tags: ['Warmtepomp', 'Geluidseisen', 'Trillingsdemping', 'BBL', 'Plat dak'],
+    keyPoints: [
+      'Nachtnorm van maximaal 40 dB(A) geluid op de perceelsgrens op grond van het BBL',
+      'Voorkom klankbordeffecten op houten daken met massa, veerelementen en polyurethaan-dempers',
+      'Ontkoppel leidingwerk met flexibele compensatoren en rubberen inlagen',
+    ],
+    category: 'Warmtepompen',
+    faq: [
+      { question: 'Wat zijn de wettelijke geluidseisen voor een warmtepomp op een plat dak?', answer: 'Volgens het Besluit bouwwerken leefomgeving (BBL) mag een buiten opgestelde warmtepomp \'s nachts (23:00-07:00) maximaal 40 dB(A) geluid veroorzaken op de perceelsgrens of bij ramen van buren. Overdag geldt een maximale grens van 45 dB(A).' },
+      { question: 'Hoe voorkom je een klankbordeffect bij een warmtepomp op een houten plat dak?', answer: 'Plaats stalen veerelementen of polyurethaan-dempers in plaats van standaard rubberen balken, en voeg extra massa toe met een zware betonplaat op dempingsmatten.' },
+      { question: 'Hoe ontkoppel je het leidingwerk van een warmtepomp trillingsvrij?', answer: 'Monteer direct achter de buiteneenheid flexibele leidingen of RVS-compensatoren. Gebruik bij dak- en muurdoorvoeren leidingbeugels met een rubberen inlaag en monteer leidingen contactvrij met isolatie.' },
+    ],
+  },
 ];
