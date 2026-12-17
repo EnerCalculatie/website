@@ -995,5 +995,12 @@
     "slug": "warmtepomp-plat-dak-geluidseisen-trillingsdemping",
     "status": "generated",
     "contentType": "EVERGREEN"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Hybride warmtepomp op bestaande cv-ketel aansluiten: waar let je op?",
+    "slug": "hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel",
+    "status": "generated",
+    "contentType": "EVERGREEN"
   }
 ]

@@ -2800,4 +2800,27 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Hoe ontkoppel je het leidingwerk van een warmtepomp trillingsvrij?', answer: 'Monteer direct achter de buiteneenheid flexibele leidingen of RVS-compensatoren. Gebruik bij dak- en muurdoorvoeren leidingbeugels met een rubberen inlaag en monteer leidingen contactvrij met isolatie.' },
     ],
   },
+  {
+    slug: 'hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel',
+    readingTimeMinutes: 3,
+    title: 'Hybride warmtepomp op bestaande cv-ketel aansluiten: waar let je op?',
+    seoTitle: 'Hybride warmtepomp op bestaande cv-ketel aansluiten?',
+    description:
+      'Kun je een hybride warmtepomp aansluiten op een bestaande cv-ketel? Ontdek de voorwaarden, risico\'s bij ketels ouder dan 10 jaar en installatietips.',
+    date: '2026-12-17',
+    excerpt:
+      'Een hybride warmtepomp op een bestaande cv-ketel aansluiten kan mits de ketel in goede staat is en jonger dan 10 tot 12 jaar. Lees hier alle aandachtspunten en risico\'s.',
+    tags: ['hybride warmtepomp', 'cv-ketel', 'installatie', 'verwarming'],
+    keyPoints: [
+      'Aansluiten op een bestaande cv-ketel kan als deze technisch goed functioneert en jonger is dan 10-12 jaar.',
+      'Oudere cv-ketels verhogen het risico op storingen, rendementsverlies en extra installatiekosten achteraf.',
+      'Het grondig doorspoelen van het cv-circuit voorkomt schade aan de warmtepomp door magnetiet en vuil.',
+    ],
+    category: 'Warmtepompen',
+    faq: [
+      { question: 'Kan een hybride warmtepomp op elke bestaande cv-ketel?', answer: 'Nee, de cv-ketel moet technisch in goede staat zijn en bij voorkeur een HR107-ketel betreffen die niet ouder is dan 10 tot 12 jaar.' },
+      { question: 'Waarom een oude cv-ketel vervangen bij aanschaf van een hybride warmtepomp?', answer: 'Het voorkomt dubbele installatiekosten achteraf en beschermt de nieuwe warmtepomp tegen vuilschade uit het oude cv-circuit.' },
+      { question: 'Wat gebeurt er als een oude cv-ketel uitvalt bij een hybride systeem?', answer: 'De warmtepomp blijft het huis grotendeels verwarmen, maar je zit zonder warm tapwater en mist bijverwarming bij extreme kou.' },
+    ],
+  },
 ];
