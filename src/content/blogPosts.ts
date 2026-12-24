@@ -2823,4 +2823,28 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Wat gebeurt er als een oude cv-ketel uitvalt bij een hybride systeem?', answer: 'De warmtepomp blijft het huis grotendeels verwarmen, maar je zit zonder warm tapwater en mist bijverwarming bij extreme kou.' },
     ],
   },
+  {
+    slug: 'rendement-airco-bij-vorst',
+    readingTimeMinutes: 2,
+    title: 'Rendement van een airco bij vorst: zo presteert de COP',
+    seoTitle: 'Airco verwarmen bij vorst: rendement en COP',
+    description:
+      'Ontdek hoe het rendement en de COP van een inverter-airco veranderen bij vorst, hoe de ontdooicyclus werkt en hoe je energie bespaart.',
+    date: '2026-12-24',
+    excerpt:
+      'Bij +7°C levert een inverter-airco 4 tot 5 kWh warmte per kWh stroom. Zakt het kwik onder het vriespunt, dan verandert de COP en vraagt de ontdooicyclus extra energie.',
+    tags: ['airco verwarmen', 'COP rendement', 'ontdooicyclus', 'lucht-lucht warmtepomp', 'energiebesparing'],
+    keyPoints: [
+      'Bij +7°C behalen inverter-airco\'s een COP van 4,0 tot 5,0, wat bij lichte vorst zakt naar 2,5 tot 3,0.',
+      'Zelfs bij -15°C blijft een COP van 1,5 tot 2,0 behouden, wat twee keer zo efficiënt is als een elektrische radiatorkachel.',
+      'De ontdooicyclus (defrost) treedt op bij -5°C tot +5°C bij hoge luchtvochtigheid en zorgt voor een kortstondige stroompiek.',
+      'Beperk nachtverlaging tot maximaal 1 à 2°C om een inefficiënte opwarmfase te voorkomen.',
+    ],
+    category: 'Airco',
+    faq: [
+      { question: 'Wat is de COP van een airco bij vorst?', answer: 'Bij buitentemperaturen van 0°C tot -7°C zakt de COP van een inverter-airco naar gemiddeld 2,5 tot 3,0. Bij extreme vrieskou van -15°C blijft een COP van circa 1,5 tot 2,0 behouden.' },
+      { question: 'Waarom verbruikt een airco extra stroom tijdens de ontdooicyclus?', answer: 'Bij temperaturen rond het vriespunt vriest luchtvochtigheid vast op de buitenunit. De airco keert zijn werking tijdelijk om om het ijs te smelten, wat zorgt voor een kortstondig hoger piekverbruik.' },
+      { question: 'Hoeveel nachtverlaging wordt aangeraden bij een verwarmende airco?', answer: 'Het is raadzaam om de nachtverlaging te beperken tot maximaal 1 à 2°C. Een afgekoelde ruimte opwarmen kost bij vrieskou relatief veel energie en leidt tot een inefficiënte piek in het verbruik.' },
+    ],
+  },
 ];

@@ -1002,5 +1002,12 @@
     "slug": "hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel",
     "status": "generated",
     "contentType": "EVERGREEN"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Rendement van een airco bij vorst: zo presteert de COP",
+    "slug": "rendement-airco-bij-vorst",
+    "status": "generated",
+    "contentType": "EVERGREEN"
   }
 ]

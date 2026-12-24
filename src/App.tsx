@@ -183,6 +183,7 @@ const CalculatiefoutenVoorkomenDuurzameInstallatiesArticle = lazyRoute('/blog/ca
 const GeenDubbeleEnergiebelastingThuisbatterij2027Article = lazyRoute('/blog/geen-dubbele-energiebelasting-thuisbatterij-2027', () => import('./components/blog/GeenDubbeleEnergiebelastingThuisbatterij2027Article').then(m => ({ default: m.GeenDubbeleEnergiebelastingThuisbatterij2027Article })));
 const WarmtepompPlatDakGeluidseisenTrillingsdempingArticle = lazyRoute('/blog/warmtepomp-plat-dak-geluidseisen-trillingsdemping', () => import('./components/blog/WarmtepompPlatDakGeluidseisenTrillingsdempingArticle').then(m => ({ default: m.WarmtepompPlatDakGeluidseisenTrillingsdempingArticle })));
 const HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle = lazyRoute('/blog/hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel', () => import('./components/blog/HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle').then(m => ({ default: m.HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle })));
+const RendementAircoBijVorstArticle = lazyRoute('/blog/rendement-airco-bij-vorst', () => import('./components/blog/RendementAircoBijVorstArticle').then(m => ({ default: m.RendementAircoBijVorstArticle })));
 
 // Eén gedeelde module voor de vijf rekentool-landingspagina's; per pad een
 // eigen lazy component die de juiste slug doorgeeft.
@@ -409,6 +410,7 @@ export function AppContent() {
             <Route path="/blog/geen-dubbele-energiebelasting-thuisbatterij-2027" element={<GeenDubbeleEnergiebelastingThuisbatterij2027Article />} />
             <Route path="/blog/warmtepomp-plat-dak-geluidseisen-trillingsdemping" element={<WarmtepompPlatDakGeluidseisenTrillingsdempingArticle />} />
             <Route path="/blog/hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel" element={<HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle />} />
+            <Route path="/blog/rendement-airco-bij-vorst" element={<RendementAircoBijVorstArticle />} />
             <Route path="/rekentool-zonnepanelen" element={<ZonnepanelenLanding />} />
             <Route path="/rekentool-thuisbatterij" element={<ThuisbatterijLanding />} />
             <Route path="/rekentool-warmtepomp" element={<WarmtepompLanding />} />

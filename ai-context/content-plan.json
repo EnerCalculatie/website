@@ -30,8 +30,10 @@
     "contentType": "PRACTICAL",
     "priority": 7,
     "slug": "airco-verwarmen-bij-vorst-hoe-daalt-de-cop-en-voorkomt-u-een-hoge-energierekening",
-    "status": "planned",
-    "createdAt": "2026-10-27T09:32:29.645Z"
+    "status": "generated",
+    "createdAt": "2026-10-27T09:32:29.645Z",
+    "generatedSlug": "rendement-airco-bij-vorst",
+    "generatedAt": "2026-12-24T11:10:09.918Z"
   },
   {
     "title": "Laadpaal met vaste kabel of socket thuis: welke keuze past het beste bij uw situatie?",
