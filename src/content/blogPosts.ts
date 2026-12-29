@@ -2847,4 +2847,28 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Hoeveel nachtverlaging wordt aangeraden bij een verwarmende airco?', answer: 'Het is raadzaam om de nachtverlaging te beperken tot maximaal 1 à 2°C. Een afgekoelde ruimte opwarmen kost bij vrieskou relatief veel energie en leidt tot een inefficiënte piek in het verbruik.' },
     ],
   },
+  {
+    slug: 'netbeheerders-zetten-slimme-apparaten-in-tegen-netcongestie',
+    readingTimeMinutes: 2,
+    title: 'Netbeheerders zetten 16.000 slimme apparaten in tegen netcongestie',
+    seoTitle: 'Netbeheerders sturen slimme apparaten aan tegen netcongestie',
+    description:
+      'Netbeheerders sturen 16.000 thuisbatterijen, warmtepompen en laadpalen slim aan tegen netcongestie. Ontdek wat dit betekent voor jouw vergoeding.',
+    date: '2026-12-29',
+    excerpt:
+      'Netbeheerders en energieleveranciers zetten geautomatiseerd slimme thuisbatterijen, laadpalen en warmtepompen in om de piekbelasting op het stroomnet op te vangen.',
+    tags: ['Nieuws', 'Netcongestie', 'Thuisbatterij', 'Warmtepomp', 'Laadpaal', 'HEMS', 'Energienet'],
+    keyPoints: [
+      '16.000 slimme apparaten leverden 86 MW flexibel vermogen tijdens de avondpiek.',
+      'Samenwerking tussen netbeheerders (o.a. Liander, Stedin, TenneT) en energieleveranciers via GOPACS en EDSN.',
+      'Huiseigenaren kunnen een vergoeding ontvangen van 60 tot 120 euro per kW per jaar via de leverancier.',
+      'Apparatuur dient voorbereid te zijn op aansturing via een Home Energy Management System (HEMS).',
+    ],
+    category: 'Thuisbatterijen',
+    faq: [
+      { question: 'Hoeveel vergoeding kun je krijgen voor het ontlasten van het stroomnet?', answer: 'Netbeheerders vergoeden marktpartijen 60 tot 120 euro per kilowatt per jaar. Het precieze bedrag dat je als huiseigenaar ontvangt, verschilt per energieleverancier.' },
+      { question: 'Welke apparaten kunnen worden ingezet tegen netcongestie?', answer: 'Slimme thuisbatterijen, laadpalen en warmtepompen die geschikt zijn voor externe aansturing en gekoppeld kunnen worden aan een HEMS.' },
+      { question: 'Merk je iets van de geautomatiseerde sturing in huis?', answer: 'Nee, tijdens piekmomenten draaien warmtepompen en laadpalen tijdelijk op een lager vermogen met behoud van comfort, terwijl batterijen stroom terugleveren.' },
+    ],
+  },
 ];
