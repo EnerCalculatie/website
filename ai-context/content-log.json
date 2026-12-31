@@ -1017,5 +1017,12 @@
     "status": "generated",
     "contentType": "NEWS",
     "category": "Thuisbatterijen"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Vaste kabel of socket laadpaal: wat is de beste keuze thuis?",
+    "slug": "vaste-kabel-of-socket-laadpaal",
+    "status": "generated",
+    "contentType": "EVERGREEN"
   }
 ]

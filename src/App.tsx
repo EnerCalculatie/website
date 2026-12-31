@@ -185,6 +185,7 @@ const WarmtepompPlatDakGeluidseisenTrillingsdempingArticle = lazyRoute('/blog/wa
 const HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle = lazyRoute('/blog/hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel', () => import('./components/blog/HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle').then(m => ({ default: m.HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle })));
 const RendementAircoBijVorstArticle = lazyRoute('/blog/rendement-airco-bij-vorst', () => import('./components/blog/RendementAircoBijVorstArticle').then(m => ({ default: m.RendementAircoBijVorstArticle })));
 const NetbeheerdersZettenSlimmeApparatenInTegenNetcongestieArticle = lazyRoute('/blog/netbeheerders-zetten-slimme-apparaten-in-tegen-netcongestie', () => import('./components/blog/NetbeheerdersZettenSlimmeApparatenInTegenNetcongestieArticle').then(m => ({ default: m.NetbeheerdersZettenSlimmeApparatenInTegenNetcongestieArticle })));
+const VasteKabelOfSocketLaadpaalArticle = lazyRoute('/blog/vaste-kabel-of-socket-laadpaal', () => import('./components/blog/VasteKabelOfSocketLaadpaalArticle').then(m => ({ default: m.VasteKabelOfSocketLaadpaalArticle })));
 
 // Eén gedeelde module voor de vijf rekentool-landingspagina's; per pad een
 // eigen lazy component die de juiste slug doorgeeft.
@@ -413,6 +414,7 @@ export function AppContent() {
             <Route path="/blog/hybride-warmtepomp-aansluiten-op-bestaande-cv-ketel" element={<HybrideWarmtepompAansluitenOpBestaandeCvKetelArticle />} />
             <Route path="/blog/rendement-airco-bij-vorst" element={<RendementAircoBijVorstArticle />} />
             <Route path="/blog/netbeheerders-zetten-slimme-apparaten-in-tegen-netcongestie" element={<NetbeheerdersZettenSlimmeApparatenInTegenNetcongestieArticle />} />
+            <Route path="/blog/vaste-kabel-of-socket-laadpaal" element={<VasteKabelOfSocketLaadpaalArticle />} />
             <Route path="/rekentool-zonnepanelen" element={<ZonnepanelenLanding />} />
             <Route path="/rekentool-thuisbatterij" element={<ThuisbatterijLanding />} />
             <Route path="/rekentool-warmtepomp" element={<WarmtepompLanding />} />

@@ -2871,4 +2871,28 @@ export const blogPosts: BlogPostMeta[] = [
       { question: 'Merk je iets van de geautomatiseerde sturing in huis?', answer: 'Nee, tijdens piekmomenten draaien warmtepompen en laadpalen tijdelijk op een lager vermogen met behoud van comfort, terwijl batterijen stroom terugleveren.' },
     ],
   },
+  {
+    slug: 'vaste-kabel-of-socket-laadpaal',
+    readingTimeMinutes: 3,
+    title: 'Vaste kabel of socket laadpaal: wat is de beste keuze thuis?',
+    seoTitle: 'Vaste kabel of socket laadpaal: wat is beter?',
+    description:
+      'Twijfel je tussen een vaste kabel of socket laadpaal? Vergelijk gebruiksgemak, slijtage, flexibiliteit en installatie-eisen voor thuis laden.',
+    date: '2026-12-31',
+    excerpt:
+      'Kies je bij een laadpaal thuis voor het comfort van een vaste kabel of voor de flexibiliteit en nette gevel van een socket laadpaal? Ontdek de belangrijkste verschillen.',
+    tags: ['Laadpalen', 'Vaste kabel', 'Socket laadpaal', 'Type 2 stekker', 'Dynamic Load Balancing'],
+    keyPoints: [
+      'Een vaste kabel biedt maximaal dagelijks gemak, maar is gevoeliger voor weersinvloeden en UV-straling.',
+      'Met een socket laadpaal kun je zowel Type 1 als Type 2 voertuigen laden door een losse kabel te gebruiken.',
+      'Losse laadkabels kunnen via moderne laders (zoals Easee, Zaptec en Wallbox) digitaal worden vergrendeld tegen diefstal.',
+      'Dynamic Load Balancing en de juiste kabeldiameter zijn essentieel om overbelasting en spanningsverlies te voorkomen.',
+    ],
+    category: 'Laadpalen',
+    faq: [
+      { question: 'Wat is het voordeel van een laadpaal met vaste kabel?', answer: 'Een vaste kabel biedt direct laadgemak omdat je niet telkens een losse kabel uit de auto hoeft te halen. Je kunt meteen inpluggen bij aankomst.' },
+      { question: 'Wanneer kies je beter voor een socket laadpaal?', answer: 'Een socket laadpaal is de beste keuze als je een strakke gevel wilt zonder opgerolde kabel en flexibiliteit wenst om ook Type 1 auto\'s of vervangende kabels te gebruiken.' },
+      { question: 'Kan een losse laadkabel uit een socket laadpaal gestolen worden?', answer: 'Nee, de meeste moderne socket laadpalen bieden een functie via de app waarmee je de losse laadkabel permanent in de socket kunt vergrendelen.' },
+    ],
+  },
 ];
